@@ -1,0 +1,6 @@
+data/
+*.xml
+*.zip
+build/
+__pycache__/
+*.pyc
